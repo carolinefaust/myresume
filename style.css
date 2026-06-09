@@ -1,0 +1,169 @@
+/* Box sizing rule to ensure padding doesn't break layouts */
+* {
+    box-sizing: border-box;
+}
+
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light grey background */
+    color: #212529; /* Dark grey text */
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #dc3545; /* Costco Red */
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+/* Main Container Styling */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content-wrapper {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-top: 5px solid #dc3545;
+}
+
+/* Typography & Colors */
+.highlight-red {
+    color: #dc3545;
+    margin-top: 0;
+}
+
+.lead {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.divider {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Custom Yellow Button */
+.btn-yellow {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #000;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    transition: background-color 0.2s ease;
+}
+
+.btn-yellow:hover {
+    background-color: #e0a800;
+}
+
+/* Image Gallery via CSS Grid */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal columns */
+    gap: 20px; /* Space between images */
+    margin-top: 20px;
+}
+
+.gallery-item {
+    text-align: center;
+}
+
+.gallery-item h5 {
+    color: #6c757d;
+    margin-top: 10px;
+}
+
+.custom-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover; 
+    border: 3px solid #dc3545;
+    border-radius: 6px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease-in-out;
+}
+
+.custom-img:hover {
+    transform: scale(1.05);
+}
+
+/* VIP Seating Area: Parent Element for positioning */
+.relative-box {
+    position: relative; 
+    padding: 30px;
+    border: 1px solid #dc3545;
+    border-radius: 8px;
+    margin-top: 20px;
+    
+    /* Background Image Settings */
+    background-image: url('https://images.unsplash.com/photo-1534723452862-4c874018d66d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover; 
+    background-position: center; 
+    
+    /* Overlay settings to keep text readable */
+    background-color: rgba(255, 255, 255, 0.85); 
+    background-blend-mode: overlay;
+}
+
+/* VIP Seating Text Layout */
+.restricted-width {
+    width: 75%;
+    line-height: 1.6;
+}
+
+.perks-title {
+    margin-top: 25px;
+    font-size: 1.1rem;
+}
+
+.italic-text {
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Absolute Positioning (Top, Left, Right, Height) */
+.absolute-box {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    height: auto;
+    width: 220px;
+    text-align: center;
+    border: 2px dashed #dc3545; 
+    background-color: #ffc107;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.small-text {
+    font-size: 0.8rem;
+    display: block;
+    margin-top: 5px;
+}
